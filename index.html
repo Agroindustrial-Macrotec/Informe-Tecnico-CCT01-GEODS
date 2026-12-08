@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Informe Técnico de Diagnóstico | Unidad 5026 - GEODS De Venezuela · Agroindustrial Macrotec C.A.</title>
+  
+  <!-- SEO & Technical Metadata -->
+  <meta name="description" content="Informe Técnico de Diagnóstico del Camión Peterbilt Coiled Tubing Unidad 5026 (Motor Cummins ISX 500) ejecutado por Agroindustrial Macrotec C.A. para GEODS De Venezuela. Descarga directa de reportes PDF y presentación ejecutiva PPTX.">
+  <meta name="keywords" content="Informe Técnico, Diagnóstico, Coiled Tubing, Peterbilt, Cummins ISX 500, GEODS De Venezuela, Agroindustrial Macrotec, OBD HD, Ancel X7 HD, DTC, DPF, El Tigre, Anzoátegui">
+  <meta name="author" content="Agroindustrial Macrotec C.A.">
+  <meta name="theme-color" content="#0b0f12">
+
+  <!-- Open Graph / WhatsApp Preview Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="./">
+  <meta property="og:title" content="INFORME TÉCNICO DE DIAGNÓSTICO | Unidad 5026 · GEODS De Venezuela">
+  <meta property="og:description" content="Camión Peterbilt Coiled Tubing · Motor Cummins ISX 500 (Serial 79395597). Escaneo OBD HD, Telemetría en Vivo, Códigos DTC, Plan de Acción y Descarga de Reportes PDF/PPTX.">
+  <meta property="og:image" content="./assets/img/peterbilt-5026-hero.png">
+  <meta property="og:image:alt" content="Camión Peterbilt Coiled Tubing Unidad 5026 - Agroindustrial Macrotec">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/img/logo-agroindustrial-macrotec.svg">
+  <link rel="shortcut icon" href="./assets/img/logo-agroindustrial-macrotec-web-1200px.png">
+
+  <!-- Google Fonts: Rajdhani & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (Icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Industrial CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==================== FIXED NAVIGATION BAR ==================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <!-- Brand Logo & Name -->
+      <a href="#inicio" class="nav-brand" title="Agroindustrial Macrotec C.A.">
+        <img src="./assets/img/logo-agroindustrial-macrotec.svg" alt="Agroindustrial Macrotec C.A. Logo">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">MACROTEC</span>
+          <span class="nav-brand-subtitle">Servicios Oil & Gas</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#resumen" class="nav-link">Unidad 5026</a></li>
+        <li><a href="#diagnostico" class="nav-link">Telemetría & DTC</a></li>
+        <li><a href="#documentos" class="nav-link">Descargas</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <!-- Navbar Actions (Theme Selector, WhatsApp CTA & Mobile Toggle) -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar tema (Claro / Oscuro)">
+          <i class="fa-solid fa-sun theme-icon-light"></i>
+          <i class="fa-solid fa-moon theme-icon-dark"></i>
+        </button>
+
+        <a href="https://wa.me/584220221841?text=Hola%20Agroindustrial%20Macrotec,%20deseo%20consultar%20sobre%20el%20Informe%20T%C3%A9cnico%20de%20Diagn%C3%B3stico%20de%20la%20Unidad%205026%20(GEODS%20De%20Venezuela)." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-nav">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp Directo</span>
+        </a>
+
+        <button class="mobile-toggle" aria-label="Abrir o cerrar menú de navegación">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (PORTADA DE IMPACTO) ==================== -->
+  <section id="inicio" class="hero-section">
+    <div class="hero-bg-wrapper">
+      <img src="./assets/img/peterbilt-5026-hero.png" alt="Camión Peterbilt Coiled Tubing Unidad 5026 en Taller" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="tech-badge">
+          <span class="tech-badge-dot"></span>
+          INFORME TÉCNICO DE DIAGNÓSTICO | CLIENTE: GEODS DE VENEZUELA
+        </div>
+
+        <h1 class="hero-title">
+          Camión Peterbilt Coiled Tubing: <span>Unidad 5026 · Cummins ISX 500</span>
+        </h1>
+
+        <div class="hero-meta-strip">
+          <span><i class="fa-solid fa-building"></i> Cliente: GEODS De Venezuela (RIF J-40910352-8)</span>
+          <span><i class="fa-solid fa-calendar-day"></i> Revisión: 4 de diciembre de 2026</span>
+          <span><i class="fa-solid fa-location-dot"></i> El Tigre, Anzoátegui</span>
+        </div>
+
+        <p class="hero-desc">
+          Evaluación electromecánica y escaneo computarizado OBD de Alta Definición ejecutado por <strong>Agroindustrial Macrotec, C.A.</strong> (RIF J-50868837-6). Motor Cummins ISX 500 operativo en ralentí estable (665 RPM) con inyectores 6/6 normales y alertas activas documentadas en presión de cárter, postratamiento DPF, cierre de combustible y acelerador remoto.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#documentos" class="btn btn-primary">
+            <i class="fa-solid fa-file-arrow-down"></i> Descargar Informe y PDFs
+          </a>
+          <a href="#diagnostico" class="btn btn-secondary">
+            <i class="fa-solid fa-microchip"></i> Ver Telemetría y DTC
+          </a>
+        </div>
+
+        <!-- Quick KPIs Strip -->
+        <div class="hero-kpis">
+          <div class="kpi-item">
+            <span class="kpi-value">21,837 H</span>
+            <span class="kpi-label">Horas Motor (1.38M km)</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-value red">4 DTC</span>
+            <span class="kpi-label">Fallas Activas (2 Rojas)</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-value green">6 / 6</span>
+            <span class="kpi-label">Corte Cilindros Normal</span>
+          </div>
+          <div class="kpi-item">
+            <span class="kpi-value amber">83.5 g</span>
+            <span class="kpi-label">Carga de Hollín DPF</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== IDENTIFICACIÓN DEL ACTIVO & ETAPAS ==================== -->
+  <section id="resumen" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Identificación del Activo & Protocolo</span>
+        <h2 class="section-title">Ficha Técnica de Placa Física y Lectura ECU</h2>
+        <p class="section-desc">
+          Verificación física de la placa del motor Cummins ISX 500 contrastada contra el módulo de control electrónico (OBD HD · 09:45 h) y secuencia previa de habilitación eléctrica.
+        </p>
+      </div>
+
+      <div class="project-overview-grid">
+        <div class="project-text-box">
+          <h3>Estado General de la Unidad 5026</h3>
+          <p>
+            Tras ejecutar la habilitación eléctrica de arranque (banco de 3 baterías nuevas 30H de 1250A, montaje de motor de arranque PACCAR con cambio de carbonera y restitución de fusible de ECU), se estableció comunicación estable mediante escáner <strong>Ancel X7 HD</strong> (software Peterbilt V12.31).
+          </p>
+          <p>
+            La prueba activa de <strong>corte de cilindros (6/6)</strong> confirmó una respuesta uniforme de inyección sin cilindros inoperativos (646 RPM · 14.3 V), determinando un plan correctivo focalizado en lubricación, ventilación de cárter, postratamiento DPF y ramal eléctrico.
+          </p>
+
+          <ul class="tech-spec-list">
+            <li class="tech-spec-item">
+              <i class="fa-solid fa-id-card"></i>
+              <div><strong>Unidad / VIN:</strong> 5026 · XCFR1456788899</div>
+            </li>
+            <li class="tech-spec-item">
+              <i class="fa-solid fa-gears"></i>
+              <div><strong>Motor / Familia:</strong> Cummins ISX 500 · 9CEXH0912XAL</div>
+            </li>
+            <li class="tech-spec-item">
+              <i class="fa-solid fa-barcode"></i>
+              <div><strong>Serial / CPL:</strong> 79395597 · CPL 2733 (Fab. 09/09 EE. UU.)</div>
+            </li>
+            <li class="tech-spec-item">
+              <i class="fa-solid fa-gauge-high"></i>
+              <div><strong>Potencia / Torque:</strong> 500 HP @ 2000 RPM · 1650 lb-ft</div>
+            </li>
+            <li class="tech-spec-item">
+              <i class="fa-solid fa-microchip"></i>
+              <div><strong>Calibración ECU:</strong> AV10046.51 · CVN FFFFFFFF</div>
+            </li>
+            <li class="tech-spec-item">
+              <i class="fa-solid fa-sliders"></i>
+              <div><strong>Holgura Válvulas:</strong> Adm. 0.356 mm · Esc. 0.686 mm</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="project-media-preview">
+          <img src="./assets/img/cummins-isx-placa.png" alt="Placa física oficial del motor Cummins ISX 500 Serial 79395597">
+          <div class="media-badge-overlay">
+            <div class="media-badge-title">Placa Oficial Cummins ISX 500 · Serial 79395597</div>
+            <div class="media-badge-desc">Verificada físicamente contra lectura electrónica OBD HD (Calibración AV10046.51)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secuencia Ejecutada en Campo (Etapas 1 y 2) -->
+      <div class="schedule-breakdown">
+        <div class="schedule-header">
+          <div>
+            <h4>Protocolo Ejecutado en Sitio · Etapas 1 y 2</h4>
+            <p style="font-size: 0.92rem; margin-top: 0.2rem; color: var(--text-muted);">Habilitación del sistema de encendido y diagnóstico electrónico integral Ancel X7 HD</p>
+          </div>
+          <span class="schedule-badge"><i class="fa-solid fa-screwdriver-wrench"></i> 09:34 h – 15:30 h</span>
+        </div>
+
+        <div class="timeline-phases">
+          <div class="phase-box">
+            <div class="phase-tag">Etapa 1 · Paso 01</div>
+            <div class="phase-name">Banco de Baterías 30H</div>
+            <div class="phase-details">
+              Instalación de 3 baterías nuevas de 12V tipo 30H de 1250A en paralelo para asegurar arranque confiable y estabilidad de voltaje (13.7 V – 14.3 V).
+            </div>
+          </div>
+
+          <div class="phase-box">
+            <div class="phase-tag">Etapa 1 · Paso 02</div>
+            <div class="phase-name">Arranque PACCAR & Fusilera</div>
+            <div class="phase-details">
+              Montaje de motor de arranque tras cambio de carbonera, sustitución de fusible dañado en fusilera de ECU y restitución del encendido por suiche.
+            </div>
+          </div>
+
+          <div class="phase-box">
+            <div class="phase-tag">Etapa 2 · Paso 03</div>
+            <div class="phase-name">Escaneo OBD HD & DTC</div>
+            <div class="phase-details">
+              Lectura de identificación ECU, extracción de histórico en motor y módulo de frenos (09:34 h), barrido de códigos y verificación de fallas activas (14:46 h).
+            </div>
+          </div>
+
+          <div class="phase-box">
+            <div class="phase-tag">Etapa 2 · Paso 04</div>
+            <div class="phase-name">Pruebas Activas & DPF</div>
+            <div class="phase-details">
+              Ejecución de regeneración forzada de DPF (1,113 RPM · DOC 359.6 °C), prueba de corte de cilindros (6/6 Normal) y registro de telemetría en vivo (15:29 h).
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== TELEMETRÍA, FALLAS DTC Y PLAN DE ACCIÓN ==================== -->
+  <section id="diagnostico" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Resultados de Escaneo Electrónico</span>
+        <h2 class="section-title">Telemetría en Vivo, Códigos DTC y Plan de Acción</h2>
+        <p class="section-desc">
+          Valores reales medidos en el flujo de datos (15:29 h), diagnóstico de fallas activas en ECU/Frenos y hoja de ruta de intervención mayor.
+        </p>
+      </div>
+
+      <!-- Tabla de Telemetría en Tiempo Real -->
+      <div class="telemetry-card">
+        <div class="schedule-header">
+          <div>
+            <h4><i class="fa-solid fa-chart-line" style="color: var(--primary-green-mid); margin-right: 0.4rem;"></i> Parámetros en Vivo vs. Referencia (15:29 h)</h4>
+            <p style="font-size: 0.9rem; margin-top: 0.2rem; color: var(--text-muted);">Lectura directa con motor en ralentí mediante Ancel X7 HD · Software Peterbilt V12.31</p>
+          </div>
+          <span class="schedule-badge"><i class="fa-solid fa-check-double"></i> Corte Cilindros 6/6 Normal</span>
+        </div>
+
+        <div class="telemetry-table-wrap">
+          <table class="telemetry-table">
+            <thead>
+              <tr>
+                <th>Parámetro del Motor</th>
+                <th>Valor Medido</th>
+                <th>Evaluación Técnica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Velocidad de ralentí</strong></td>
+                <td>665 RPM</td>
+                <td><span class="status-pill ok"><i class="fa-solid fa-circle-check"></i> Normal (600–800 RPM)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Voltaje batería / sensores</strong></td>
+                <td>13.7 V · 5.02 V</td>
+                <td><span class="status-pill ok"><i class="fa-solid fa-circle-check"></i> Alimentación estable</span></td>
+              </tr>
+              <tr>
+                <td><strong>Temp. refrigerante / aceite</strong></td>
+                <td>83.6 °C / 87.0 °C</td>
+                <td><span class="status-pill ok"><i class="fa-solid fa-circle-check"></i> Temperatura normal</span></td>
+              </tr>
+              <tr>
+                <td><strong>Presión riel de combustible</strong></td>
+                <td>1,754.7 kPa</td>
+                <td><span class="status-pill ok"><i class="fa-solid fa-circle-check"></i> Sin agua detectada</span></td>
+              </tr>
+              <tr>
+                <td><strong>Presión de aceite (ralentí)</strong></td>
+                <td>136.1 kPa (19.7 psi)</td>
+                <td><span class="status-pill warn"><i class="fa-solid fa-triangle-exclamation"></i> Umbral bajo · Revisión</span></td>
+              </tr>
+              <tr>
+                <td><strong>Hollín / Presión dif. DPF</strong></td>
+                <td>83.47 g · 1.03 kPa</td>
+                <td><span class="status-pill warn"><i class="fa-solid fa-triangle-exclamation"></i> Por encima de lo normal</span></td>
+              </tr>
+              <tr>
+                <td><strong>Presión del cárter</strong></td>
+                <td>1.6 kPa (2.19 V)</td>
+                <td><span class="status-pill critical"><i class="fa-solid fa-circle-exclamation"></i> Crítica · DTC 556 Activo</span></td>
+              </tr>
+              <tr>
+                <td><strong>Regeneración forzada DPF</strong></td>
+                <td>1,113 RPM · DOC 359.6 °C · DPF 296.1/243.1 °C</td>
+                <td><span class="status-pill warn"><i class="fa-solid fa-fire-flame-curved"></i> Requiere ciclo completo</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 8 Tarjetas: Fallas Activas, Sistemas Asociados y Plan de Acción -->
+      <div class="pillars-grid">
+        <!-- Card 1: DTC 556 -->
+        <div class="pillar-card card-critical">
+          <div class="pillar-icon red-variant">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <span class="pillar-meta meta-red">DTC 556 · Lámpara Roja · Activo</span>
+          <h4 class="pillar-title">Presión Crítica del Cárter</h4>
+          <p class="pillar-desc">
+            Sobrepresión grave en ventilación interna del motor (1.6 kPa / 2.19 V) con <strong>148 eventos históricos</strong> registrados en SPN 101. Requiere servicio inmediato a filtro de ventilación y evaluación mecánica de cárter.
+          </p>
+        </div>
+
+        <!-- Card 2: DTC 134 -->
+        <div class="pillar-card card-critical">
+          <div class="pillar-icon red-variant">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <span class="pillar-meta meta-red">DTC 134 · SPN 974-FMI 4 · Roja</span>
+          <h4 class="pillar-title">Acelerador Remoto 1</h4>
+          <p class="pillar-desc">
+            Voltaje por debajo de lo normal o cortocircuito a fuente baja en el circuito del sensor de posición de palanca/pedal remoto (30 eventos acumulados en SPN 974). Revisar arnés y señal de referencia.
+          </p>
+        </div>
+
+        <!-- Card 3: DTC 257 -->
+        <div class="pillar-card card-amber">
+          <div class="pillar-icon amber-variant">
+            <i class="fa-solid fa-gas-pump"></i>
+          </div>
+          <span class="pillar-meta meta-amber">DTC 257 · SPN 632-FMI 7 · Ámbar</span>
+          <h4 class="pillar-title">Válvula de Cierre de Combustible</h4>
+          <p class="pillar-desc">
+            Controlador de la válvula de cierre de combustible no responde correctamente o está desajustado/atascado mecánicamente. Verificar solenoide, asentamiento y estanqueidad del circuito de diésel.
+          </p>
+        </div>
+
+        <!-- Card 4: DTC 2639 -->
+        <div class="pillar-card card-amber">
+          <div class="pillar-icon amber-variant">
+            <i class="fa-solid fa-smog"></i>
+          </div>
+          <span class="pillar-meta meta-amber">DTC 2639 · SPN 3251-FMI 15 · Activo</span>
+          <h4 class="pillar-title">Presión Diferencial DPF (83.47 g)</h4>
+          <p class="pillar-desc">
+            Carga de hollín superior al rango recomendado con 21 eventos en postratamiento y antecedentes térmicos en EGR (126 eventos SPN 412) y turbina (75 eventos SPN 2789). Ejecutar regeneración completa.
+          </p>
+        </div>
+
+        <!-- Card 5: Módulo de Frenos -->
+        <div class="pillar-card">
+          <div class="pillar-icon blue-variant">
+            <i class="fa-solid fa-car-burst"></i>
+          </div>
+          <span class="pillar-meta">Controlador de Frenos · Módulo F</span>
+          <h4 class="pillar-title">Solenoides ABS y Red J1939</h4>
+          <p class="pillar-desc">
+            Fallas activas <strong>SPN 806-FMI 5</strong> (circuito abierto solenoide TCV eje motriz) y <strong>SPN 797-FMI 5</strong> (solenoide PMV izquierdo), más 42 eventos históricos en enlace serie J1939 (SPN 639).
+          </p>
+        </div>
+
+        <!-- Card 6: Plan Lubricación -->
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <i class="fa-solid fa-oil-can"></i>
+          </div>
+          <span class="pillar-meta meta-green">Plan de Acción · Intervención Mayor</span>
+          <h4 class="pillar-title">Lubricación, Cárter y Flushing</h4>
+          <p class="pillar-desc">
+            Desmontaje de cárter para limpieza interna de lodos, mantenimiento de malla y sello del colector de succión, inspección mecánica de bomba de aceite y doble flushing con <strong>Shell Rimula R4X 15W-40</strong>.
+          </p>
+        </div>
+
+        <!-- Card 7: Plan Enfriamiento y Ramal -->
+        <div class="pillar-card">
+          <div class="pillar-icon blue-variant">
+            <i class="fa-solid fa-temperature-half"></i>
+          </div>
+          <span class="pillar-meta meta-green">Plan de Acción · Enfriamiento & Ramal</span>
+          <h4 class="pillar-title">Radiador y Ramal Eléctrico</h4>
+          <p class="pillar-desc">
+            Flushing interno del circuito de refrigeración, desmontaje y prueba de panal del radiador, recuperación de cableado manipulado en el motor y protección de conectores y masas contra roce térmico.
+          </p>
+        </div>
+
+        <!-- Card 8: Plan Cierre -->
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <i class="fa-solid fa-clipboard-check"></i>
+          </div>
+          <span class="pillar-meta meta-green">Plan de Acción · Controles y Cierre</span>
+          <h4 class="pillar-title">Corrección DTC y Validación Final</h4>
+          <p class="pillar-desc">
+            Servicio al respiradero de cárter (DTC 556), corrección de combustible y acelerador remoto (DTC 257/134), regeneración integral de DPF, reparación de solenoides de frenos y escaneo final certificado.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CENTRO DE DESCARGAS TÉCNICAS (PPTX & PDFs) ==================== -->
+  <section id="documentos" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Documentación Oficial Descargable</span>
+        <h2 class="section-title">Centro de Descargas · Informe PPTX y Reportes PDF</h2>
+        <p class="section-desc">
+          Seleccione cualquier documento oficial de la inspección de la <strong>Unidad 5026</strong> para descargarlo directamente en su computadora o teléfono móvil.
+        </p>
+      </div>
+
+      <div class="docs-grid">
+        <!-- Doc 1: Presentación PPTX Principal -->
+        <div class="doc-card doc-pptx" data-doc-name="Informe Técnico de Diagnóstico - GEODS De Venezuela.pptx">
+          <div class="doc-card-top">
+            <div class="doc-icon-box pptx">
+              <i class="fa-solid fa-file-powerpoint"></i>
+            </div>
+            <div class="doc-head-info">
+              <span class="doc-format-tag pptx">Presentación Ejecutiva · PPTX</span>
+              <h4 class="doc-title">Informe Técnico de Diagnóstico — GEODS De Venezuela</h4>
+              <div class="doc-meta">
+                <span><i class="fa-solid fa-layer-group"></i> 15 Láminas</span>
+                <span><i class="fa-solid fa-hard-drive"></i> 2.1 MB</span>
+                <span><i class="fa-solid fa-calendar"></i> 04/12/2026</span>
+              </div>
+            </div>
+          </div>
+          <p class="doc-desc">
+            Dossier gerencial completo en PowerPoint: ficha técnica de placa y ECU, fotos de habilitación eléctrica, telemetría, gráficas de fallas históricas y plan de acción detallado.
+          </p>
+          <div class="doc-actions">
+            <a href="./assets/docs/Informe-Tecnico-Diagnostico-GEODS-De-Venezuela.pptx" download="Informe Técnico de Diagnóstico - GEODS De Venezuela.pptx" class="doc-btn-download">
+              <i class="fa-solid fa-download"></i> Descargar PPTX
+            </a>
+          </div>
+        </div>
+
+        <!-- Doc 2: Parámetros en Vivo ON -->
+        <div class="doc-card doc-pdf" data-doc-name="CCT 01 PARÁMETROS ON.pdf">
+          <div class="doc-card-top">
+            <div class="doc-icon-box pdf">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <div class="doc-head-info">
+              <span class="doc-format-tag pdf">Reporte Escáner · PDF</span>
+              <h4 class="doc-title">CCT 01 — Parámetros en Vivo (Motor Encendido ON)</h4>
+              <div class="doc-meta">
+                <span><i class="fa-solid fa-file-lines"></i> 6 Páginas</span>
+                <span><i class="fa-solid fa-hard-drive"></i> 380 KB</span>
+                <span><i class="fa-solid fa-clock"></i> 15:29 h</span>
+              </div>
+            </div>
+          </div>
+          <p class="doc-desc">
+            Flujo completo de datos en tiempo real del motor Cummins ISX: presiones, temperaturas, voltajes de sensores, carga de hollín DPF (83.47 g), turbo, EGR y horas de operación.
+          </p>
+          <div class="doc-actions">
+            <a href="./assets/docs/CCT01-Parametros-En-Vivo-ON.pdf" download="CCT 01 PARÁMETROS ON.pdf" class="doc-btn-download">
+              <i class="fa-solid fa-download"></i> Descargar PDF
+            </a>
+            <a href="./assets/docs/CCT01-Parametros-En-Vivo-ON.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn-preview" title="Abrir PDF en nueva pestaña">
+              <i class="fa-solid fa-eye"></i> Ver
+            </a>
+          </div>
+        </div>
+
+        <!-- Doc 3: DTC ON -->
+        <div class="doc-card doc-pdf" data-doc-name="CCT01 DTC ON.pdf">
+          <div class="doc-card-top">
+            <div class="doc-icon-box pdf">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <div class="doc-head-info">
+              <span class="doc-format-tag pdf">Reporte Escáner · PDF</span>
+              <h4 class="doc-title">CCT 01 — Códigos de Falla DTC (Motor Encendido ON)</h4>
+              <div class="doc-meta">
+                <span><i class="fa-solid fa-file-lines"></i> 2 Páginas</span>
+                <span><i class="fa-solid fa-hard-drive"></i> 368 KB</span>
+                <span><i class="fa-solid fa-clock"></i> 14:46 h</span>
+              </div>
+            </div>
+          </div>
+          <p class="doc-desc">
+            Lectura de códigos presentes con motor en marcha tras barrido inicial: DTC 556 (Roja · Cárter), DTC 134 (Roja · Acelerador remoto), DTC 257 (Ámbar · Combustible) y DTC 2639 (DPF).
+          </p>
+          <div class="doc-actions">
+            <a href="./assets/docs/CCT01-DTC-Motor-Encendido-ON.pdf" download="CCT01 DTC ON.pdf" class="doc-btn-download">
+              <i class="fa-solid fa-download"></i> Descargar PDF
+            </a>
+            <a href="./assets/docs/CCT01-DTC-Motor-Encendido-ON.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn-preview" title="Abrir PDF en nueva pestaña">
+              <i class="fa-solid fa-eye"></i> Ver
+            </a>
+          </div>
+        </div>
+
+        <!-- Doc 4: DTC OFF 04-12-2026 -->
+        <div class="doc-card doc-pdf" data-doc-name="CT DTC OFF 04-12-2026.pdf">
+          <div class="doc-card-top">
+            <div class="doc-icon-box pdf">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <div class="doc-head-info">
+              <span class="doc-format-tag pdf">Reporte Escáner · PDF</span>
+              <h4 class="doc-title">CT — Códigos de Falla DTC (Motor Apagado OFF · Histórico)</h4>
+              <div class="doc-meta">
+                <span><i class="fa-solid fa-file-lines"></i> 4 Páginas</span>
+                <span><i class="fa-solid fa-hard-drive"></i> 374 KB</span>
+                <span><i class="fa-solid fa-clock"></i> 09:34 h</span>
+              </div>
+            </div>
+          </div>
+          <p class="doc-desc">
+            Memoria completa de códigos SPN/FMI al inicio de la inspección: 3 códigos activos y 16 códigos históricos detallados con conteo de ocurrencias en cárter, EGR, turbina, aceite y ECM.
+          </p>
+          <div class="doc-actions">
+            <a href="./assets/docs/CCT01-DTC-Motor-Apagado-OFF-04-12-2026.pdf" download="CT DTC OFF 04-12-2026.pdf" class="doc-btn-download">
+              <i class="fa-solid fa-download"></i> Descargar PDF
+            </a>
+            <a href="./assets/docs/CCT01-DTC-Motor-Apagado-OFF-04-12-2026.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn-preview" title="Abrir PDF en nueva pestaña">
+              <i class="fa-solid fa-eye"></i> Ver
+            </a>
+          </div>
+        </div>
+
+        <!-- Doc 5: ID Engine -->
+        <div class="doc-card doc-pdf" data-doc-name="CT ID ENGINE.pdf">
+          <div class="doc-card-top">
+            <div class="doc-icon-box pdf">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <div class="doc-head-info">
+              <span class="doc-format-tag pdf">Identificación ECU · PDF</span>
+              <h4 class="doc-title">CT — Identificación de Motor Cummins ISX (ECU Info)</h4>
+              <div class="doc-meta">
+                <span><i class="fa-solid fa-file-lines"></i> 1 Página</span>
+                <span><i class="fa-solid fa-hard-drive"></i> 367 KB</span>
+                <span><i class="fa-solid fa-clock"></i> 09:45 h</span>
+              </div>
+            </div>
+          </div>
+          <p class="doc-desc">
+            Certificado electrónico del módulo ECM: VIN XCFR1456788899, Unidad 5026, Modelo 6X2u07D1500000000(ISX), Serial 79395597, Calibración AV10046.51 y códigos de software 1 al 6.
+          </p>
+          <div class="doc-actions">
+            <a href="./assets/docs/CCT01-Identificacion-Motor-Cummins-ISX.pdf" download="CT ID ENGINE.pdf" class="doc-btn-download">
+              <i class="fa-solid fa-download"></i> Descargar PDF
+            </a>
+            <a href="./assets/docs/CCT01-Identificacion-Motor-Cummins-ISX.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn-preview" title="Abrir PDF en nueva pestaña">
+              <i class="fa-solid fa-eye"></i> Ver
+            </a>
+          </div>
+        </div>
+
+        <!-- Doc 6: DTC Módulo Frenos -->
+        <div class="doc-card doc-pdf" data-doc-name="DTC MODULO F.pdf">
+          <div class="doc-card-top">
+            <div class="doc-icon-box pdf">
+              <i class="fa-solid fa-file-pdf"></i>
+            </div>
+            <div class="doc-head-info">
+              <span class="doc-format-tag pdf">Módulo de Frenos · PDF</span>
+              <h4 class="doc-title">DTC Módulo F — Controlador del Sistema de Frenos</h4>
+              <div class="doc-meta">
+                <span><i class="fa-solid fa-file-lines"></i> 1 Página</span>
+                <span><i class="fa-solid fa-hard-drive"></i> 367 KB</span>
+                <span><i class="fa-solid fa-clock"></i> 09:43 h</span>
+              </div>
+            </div>
+          </div>
+          <p class="doc-desc">
+            Escaneo del módulo controlador de frenos: circuitos abiertos activos en solenoide TCV (SPN 806-FMI 5) y PMV izquierda del eje motriz (SPN 797-FMI 5), más historial de red J1939.
+          </p>
+          <div class="doc-actions">
+            <a href="./assets/docs/CCT01-DTC-Modulo-Frenos-ABS.pdf" download="DTC MODULO F.pdf" class="doc-btn-download">
+              <i class="fa-solid fa-download"></i> Descargar PDF
+            </a>
+            <a href="./assets/docs/CCT01-DTC-Modulo-Frenos-ABS.pdf" target="_blank" rel="noopener noreferrer" class="doc-btn-preview" title="Abrir PDF en nueva pestaña">
+              <i class="fa-solid fa-eye"></i> Ver
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALERÍA TÉCNICA INTERACTIVA ==================== -->
+  <section id="galeria" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Evidencias de Campo y Telemetría</span>
+        <h2 class="section-title">Galería Técnica & Registro Fotográfico</h2>
+        <p class="section-desc">
+          Toque cualquier fotografía o captura del escáner Ancel X7 HD para inspeccionarla en pantalla completa con navegación táctil.
+        </p>
+      </div>
+
+      <!-- Filtros de categoría -->
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">Todas las Evidencias</button>
+        <button class="filter-btn" data-filter="unidad">Unidad & Motor</button>
+        <button class="filter-btn" data-filter="etapa1">Etapa 1 Eléctrica</button>
+        <button class="filter-btn" data-filter="escaner">Escáner & Pruebas</button>
+      </div>
+
+      <!-- Cuadrícula de Galería -->
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-card" data-category="unidad" 
+             data-img-src="./assets/img/peterbilt-5026-hero.png" 
+             data-title="Camión Peterbilt Coiled Tubing — Unidad 5026" 
+             data-desc="Vista de la unidad pesada de GEODS De Venezuela posicionada en taller para la inspección electromecánica del 4 de diciembre de 2026.">
+          <div class="gallery-thumb-wrap">
+            <img src="./assets/img/peterbilt-5026-hero.png" alt="Camión Peterbilt Coiled Tubing Unidad 5026" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Unidad & Motor</span>
+            <h4 class="gallery-card-title">Camión Peterbilt Unidad 5026</h4>
+            <p class="gallery-card-desc">Unidad Coiled Tubing equipada con planta motriz diésel Cummins ISX 500 en patio de servicio.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-card" data-category="unidad" 
+             data-img-src="./assets/img/cummins-isx-placa.png" 
+             data-title="Placa Física del Motor Cummins ISX 500" 
+             data-desc="Identificación física del motor: Serial 79395597, Familia 9CEXH0912XAL, CPL 2733, 500 HP @ 2000 RPM, Torque 1650 lb-ft.">
+          <div class="gallery-thumb-wrap">
+            <img src="./assets/img/cummins-isx-placa.png" alt="Placa física Cummins ISX 500" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Identificación del Activo</span>
+            <h4 class="gallery-card-title">Placa Cummins ISX · Serial 79395597</h4>
+            <p class="gallery-card-desc">Verificación física de calibración, holguras de válvulas y datos de fabricación contra la ECU.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-card" data-category="etapa1" 
+             data-img-src="./assets/img/etapa1-baterias-30h.png" 
+             data-title="Banco de 3 Baterías Nuevas 12V Tipo 30H (1250A)" 
+             data-desc="Instalación y conexión en paralelo del banco de baterías Duncan 30H para restablecer la capacidad de arranque del motor ISX.">
+          <div class="gallery-thumb-wrap">
+            <img src="./assets/img/etapa1-baterias-30h.png" alt="Banco de 3 baterías 30H 1250A" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Etapa 1 · Habilitación Eléctrica</span>
+            <h4 class="gallery-card-title">Banco de 3 Baterías 30H (1250A)</h4>
+            <p class="gallery-card-desc">Conexión en paralelo revisada y verificada con carga operativa estable de 13.7 V a 14.3 V.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-card" data-category="etapa1" 
+             data-img-src="./assets/img/etapa1-arranque-paccar.png" 
+             data-title="Montaje de Motor de Arranque PACCAR" 
+             data-desc="Instalación del motor de arranque PACCAR tras mantenimiento externo con sustitución de carbonera y verificación de terminales.">
+          <div class="gallery-thumb-wrap">
+            <img src="./assets/img/etapa1-arranque-paccar.png" alt="Montaje motor de arranque PACCAR" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Etapa 1 · Habilitación Eléctrica</span>
+            <h4 class="gallery-card-title">Motor de Arranque PACCAR</h4>
+            <p class="gallery-card-desc">Montaje en bloque de motor con carbonera nueva y verificación de torque eléctrico de partida.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-card" data-category="etapa1" 
+             data-img-src="./assets/img/etapa1-fusilera-ecu.png" 
+             data-title="Fusilera Interna de Cabina y Señal de ECU" 
+             data-desc="Inspección de panel de fusibles y relés internos; reemplazo de fusible dañado por mala manipulación previa para restablecer arranque por suiche.">
+          <div class="gallery-thumb-wrap">
+            <img src="./assets/img/etapa1-fusilera-ecu.png" alt="Fusilera interna de cabina ECU" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Etapa 1 · Habilitación Eléctrica</span>
+            <h4 class="gallery-card-title">Fusilera Interna de Cabina</h4>
+            <p class="gallery-card-desc">Corrección de señal de encendido de ECU y restablecimiento del arranque normal por llave.</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery-card" data-category="escaner" 
+             data-img-src="./assets/img/etapa2-escaner-ancel.png" 
+             data-title="Protocolo Electrónico con Escáner Ancel X7 HD" 
+             data-desc="Lectura directa en cabina de códigos activos e históricos del motor Cummins ISX y frenos mediante software Peterbilt V12.31 OBD HD.">
+          <div class="gallery-thumb-wrap">
+            <img src="./assets/img/etapa2-escaner-ancel.png" alt="Escáner Ancel X7 HD en cabina Peterbilt" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Etapa 2 · Diagnóstico OBD HD</span>
+            <h4 class="gallery-card-title">Escáner Ancel X7 HD en Cabina</h4>
+            <p class="gallery-card-desc">Conexión OBD de Alta Definición para diagnóstico integral de ECU Cummins y módulo ABS.</p>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="gallery-card" data-category="escaner" 
+             data-img-src="./assets/img/prueba-corte-cilindros.png" 
+             data-title="Prueba Activa de Corte de Cilindros (6 / 6 Normal)" 
+             data-desc="Evaluación electrónica en modo multicilindro a 646 RPM y 14.3 V confirmando estado Normal en los 6 inyectores del motor Cummins ISX.">
+          <div class="gallery-thumb-wrap contain-wrap">
+            <img src="./assets/img/prueba-corte-cilindros.png" alt="Captura prueba de corte de cilindros 6/6 Normal" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Etapa 2 · Sistema de Inyección</span>
+            <h4 class="gallery-card-title">Prueba de Corte de Cilindros (6/6)</h4>
+            <p class="gallery-card-desc">Todos los cilindros (#1 al #6) en condición Normal sin evidencia de inyectores inoperativos.</p>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="gallery-card" data-category="escaner" 
+             data-img-src="./assets/img/regeneracion-dpf.png" 
+             data-title="Regeneración Forzada de Filtro de Partículas DPF" 
+             data-desc="Ejecución en sitio a 1,113 RPM (13.8 V): Admisión DOC 359.6 °C, Admisión DPF 296.1 °C, Salida DPF 243.1 °C con carga de hollín de 83.47 g.">
+          <div class="gallery-thumb-wrap contain-wrap">
+            <img src="./assets/img/regeneracion-dpf.png" alt="Captura regeneración forzada DPF" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Etapa 2 · Postratamiento</span>
+            <h4 class="gallery-card-title">Regeneración Forzada de DPF</h4>
+            <p class="gallery-card-desc">Monitoreo térmico en vivo del catalizador DOC y filtro DPF durante el ciclo de limpieza.</p>
+          </div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="gallery-card" data-category="escaner" 
+             data-img-src="./assets/img/grafico-ocurrencias-dtc.png" 
+             data-title="Análisis Cuantitativo · Ocurrencias Históricas por Subsistema" 
+             data-desc="Distribución acumulada de eventos en la lectura inicial (09:34 h): Cárter SPN 101 (148), Temp. EGR SPN 412 (126), Turbina SPN 2789 (75), Acelerador (30), DPF (21), ECM (14), Aceite (9).">
+          <div class="gallery-thumb-wrap contain-wrap">
+            <img src="./assets/img/grafico-ocurrencias-dtc.png" alt="Gráfico ocurrencias históricas DTC por subsistema" loading="lazy">
+            <div class="gallery-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-info">
+            <span class="gallery-category">Análisis Cuantitativo · ECU</span>
+            <h4 class="gallery-card-title">Ocurrencias Históricas por Subsistema</h4>
+            <p class="gallery-card-desc">Priorización técnica basada en frecuencia histórica de códigos registrados por el ECM.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Visualizador de imágenes ampliado">
+    <button class="lightbox-close" aria-label="Cerrar visualizador"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav-btn lightbox-prev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lightbox-nav-btn lightbox-next" aria-label="Imagen siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+
+    <div class="lightbox-content">
+      <div class="lightbox-image-container">
+        <img src="" alt="Evidencia Técnica">
+      </div>
+      <div class="lightbox-caption">
+        <h3 class="lightbox-title">Título de la Evidencia</h3>
+        <p class="lightbox-desc">Descripción técnica detallada.</p>
+        <div class="lightbox-counter">EVIDENCIA 1 DE 9</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESPALDO CORPORATIVO (SOBRE MACROTEC) ==================== -->
+  <section id="empresa" class="section-padding">
+    <div class="container">
+      <div class="corporate-grid">
+        <div class="corporate-content">
+          <span class="section-tag">Comprometidos con la Confiabilidad Operativa</span>
+          <h3>Agroindustrial Macrotec, C.A.</h3>
+          <p>
+            Contratista de ingeniería y servicios técnicos especializados con sede en <strong>El Tigre, Estado Anzoátegui, Venezuela</strong>. Brindamos diagnóstico computarizado de alta precisión, mantenimiento mayor de motores diésel pesados, sistemas hidráulicos y soporte integral en campo y taller para empresas del sector <strong>Oil & Gas</strong>.
+          </p>
+          <p>
+            Cada inspección cuenta con respaldo documental trazable en formato PDF directo desde escáner OBD HD y planes de acción enfocados en restituir la disponibilidad operativa segura de su flota.
+          </p>
+
+          <div class="capabilities-grid">
+            <div class="capability-card">
+              <h5><i class="fa-solid fa-laptop-medical"></i> Diagnóstico Electrónico HD</h5>
+              <p>Escaneo de módulos ECM, ABS y postratamiento DPF/EGR con protocolos J1939 y pruebas activas.</p>
+            </div>
+            <div class="capability-card">
+              <h5><i class="fa-solid fa-wrench"></i> Overhaul Motores Diésel</h5>
+              <p>Intervención mayor, calibración de válvulas y recuperación de motores Cummins, Caterpillar y Detroit.</p>
+            </div>
+            <div class="capability-card">
+              <h5><i class="fa-solid fa-oil-well"></i> Equipos Coiled Tubing</h5>
+              <p>Soporte electromecánico, hidráulico y eléctrico especializado para unidades de servicios a pozos.</p>
+            </div>
+            <div class="capability-card">
+              <h5><i class="fa-solid fa-shield-halved"></i> Confiabilidad & Flushing</h5>
+              <p>Mantenimiento de sistemas de lubricación, enfriamiento, ramales eléctricos y control preventivo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="corporate-visual">
+          <img src="./assets/img/logo-agroindustrial-macrotec.svg" alt="Agroindustrial Macrotec C.A.">
+          <div class="corporate-rif-badge">RIF J-50868837-6 · SERVICIO TÉCNICO MTEC</div>
+          <div class="corporate-stats">
+            <div>
+              <div class="c-stat-val">OBD HD</div>
+              <div class="c-stat-lbl">Trazabilidad Digital</div>
+            </div>
+            <div>
+              <div class="c-stat-val">Oil & Gas</div>
+              <div class="c-stat-lbl">Estándar Operativo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN DE CONTACTO ==================== -->
+  <section id="contacto" class="section-padding section-alt contact-section">
+    <div class="container">
+      <div class="contact-card-main">
+        <div class="contact-inner-grid">
+          <div class="contact-heading">
+            <span class="section-tag">Aprobación de Plan de Acción & Soporte</span>
+            <h3>¿Desea coordinar la intervención correctiva de la Unidad 5026?</h3>
+            <p>
+              Comuníquese directamente con la gerencia de operaciones de <strong>Agroindustrial Macrotec, C.A.</strong> para aprobar la ejecución del plan correctivo, solicitar presupuestos o agendar nuevas inspecciones técnicas.
+            </p>
+
+            <div class="contact-direct-btn-group">
+              <a href="https://wa.me/584220221841?text=Hola%20Agroindustrial%20Macrotec,%20deseo%20coordinar%20el%20plan%20correctivo%20del%20Informe%20T%C3%A9cnico%20de%20la%20Unidad%205026%20(GEODS%20De%20Venezuela)." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-large">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp (+58 422-0221841)
+              </a>
+
+              <a href="mailto:agroindustrialmacrotec@gmail.com?subject=Informe%20T%C3%A9cnico%20Unidad%205026%20-%20GEODS%20De%20Venezuela" class="btn-email-large">
+                <i class="fa-solid fa-envelope"></i> Enviar Correo Directo
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="contact-info-text">
+                <strong>Teléfono / WhatsApp de Operaciones</strong>
+                <a href="https://wa.me/584220221841" target="_blank" rel="noopener noreferrer">+58 422-0221841</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <strong>Correo Electrónico Corporativo</strong>
+                <a href="mailto:agroindustrialmacrotec@gmail.com">agroindustrialmacrotec@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-info-text">
+                <strong>Ubicación Geográfica</strong>
+                <span>El Tigre, Estado Anzoátegui · Código Postal 6050</span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon-box"><i class="fa-solid fa-building-shield"></i></div>
+              <div class="contact-info-text">
+                <strong>Registro Fiscal (RIF)</strong>
+                <span>Agroindustrial Macrotec, C.A. · J-50868837-6</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="./assets/img/logo-agroindustrial-macrotec.svg" alt="Agroindustrial Macrotec C.A.">
+          <div class="footer-brand-info">
+            <h4>AGROINDUSTRIAL MACROTEC, C.A. · RIF J-50868837-6</h4>
+            <p>Informe Técnico de Diagnóstico para GEODS De Venezuela (RIF J-40910352-8)</p>
+          </div>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#resumen">Unidad 5026</a></li>
+          <li><a href="#diagnostico">Telemetría & DTC</a></li>
+          <li><a href="#documentos">Descargas</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Agroindustrial Macrotec, C.A. Todos los derechos reservados.</p>
+        <span class="footer-tagline">DIAGNÓSTICO CUMMINS ISX 500 · UNIDAD 5026 · EL TIGRE, VENEZUELA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download Feedback Toast -->
+  <div id="download-toast" class="download-toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="download-toast-text">Descargando documento técnico...</span>
+  </div>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/584220221841?text=Hola%20Agroindustrial%20Macrotec,%20solicito%20informaci%C3%B3n%20sobre%20el%20Informe%20T%C3%A9cnico%20de%20la%20Unidad%205026." target="_blank" rel="noopener noreferrer" class="float-wa-btn" title="Chatear por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JavaScript Execution -->
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
